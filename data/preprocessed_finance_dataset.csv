@@ -1,0 +1,815 @@
+Date,Description,Amount,Transaction Type,Category,Account Name,Month,Year,Month_Number,Month_Name
+2018-01-01,amazon,11.11,debit,Shopping,Platinum Card,2018-01,2018,1,January
+2018-01-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-01,2018,1,January
+2018-01-02,thai restaurant,24.22,debit,Restaurants,Silver Card,2018-01,2018,1,January
+2018-01-03,credit card payment,2298.09,credit,Credit Card Payment,Platinum Card,2018-01,2018,1,January
+2018-01-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-01,2018,1,January
+2018-01-05,american tavern,25.85,debit,Restaurants,Silver Card,2018-01,2018,1,January
+2018-01-06,hardware store,18.45,debit,Home Improvement,Silver Card,2018-01,2018,1,January
+2018-01-08,gas company,45.0,debit,Utilities,Checking,2018-01,2018,1,January
+2018-01-08,hardware store,15.38,debit,Home Improvement,Silver Card,2018-01,2018,1,January
+2018-01-09,spotify,10.69,debit,Music,Platinum Card,2018-01,2018,1,January
+2018-01-10,phone company,89.46,debit,Mobile Phone,Checking,2018-01,2018,1,January
+2018-01-11,shell,34.87,debit,Gas & Fuel,Platinum Card,2018-01,2018,1,January
+2018-01-11,grocery store,43.54,debit,Groceries,Platinum Card,2018-01,2018,1,January
+2018-01-12,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-01,2018,1,January
+2018-01-13,pizza place,32.91,debit,Fast Food,Platinum Card,2018-01,2018,1,January
+2018-01-13,amazon,39.05,debit,Shopping,Platinum Card,2018-01,2018,1,January
+2018-01-15,grocery store,44.19,debit,Groceries,Silver Card,2018-01,2018,1,January
+2018-01-15,american tavern,64.11,debit,Restaurants,Silver Card,2018-01,2018,1,January
+2018-01-16,city water charges,35.0,debit,Utilities,Checking,2018-01,2018,1,January
+2018-01-16,power company,60.0,debit,Utilities,Checking,2018-01,2018,1,January
+2018-01-19,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-01,2018,1,January
+2018-01-20,amazon,50.21,debit,Shopping,Platinum Card,2018-01,2018,1,January
+2018-01-22,credit card payment,554.99,credit,Credit Card Payment,Platinum Card,2018-01,2018,1,January
+2018-01-22,credit card payment,309.81,credit,Credit Card Payment,Silver Card,2018-01,2018,1,January
+2018-01-22,credit card payment,554.99,debit,Credit Card Payment,Checking,2018-01,2018,1,January
+2018-01-22,hardware store,17.38,debit,Home Improvement,Silver Card,2018-01,2018,1,January
+2018-01-23,credit card payment,309.81,debit,Credit Card Payment,Checking,2018-01,2018,1,January
+2018-01-24,starbucks,3.0,debit,Coffee Shops,Platinum Card,2018-01,2018,1,January
+2018-01-25,internet service provider,69.99,debit,Internet,Checking,2018-01,2018,1,January
+2018-01-29,shell,30.42,debit,Gas & Fuel,Silver Card,2018-01,2018,1,January
+2018-01-29,thai restaurant,25.0,debit,Restaurants,Silver Card,2018-01,2018,1,January
+2018-01-29,brunch restaurant,17.62,debit,Restaurants,Platinum Card,2018-01,2018,1,January
+2018-02-01,grocery store,27.79,debit,Groceries,Platinum Card,2018-02,2018,2,February
+2018-02-01,amazon,11.11,debit,Shopping,Platinum Card,2018-02,2018,2,February
+2018-02-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-02,2018,2,February
+2018-02-02,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-02,2018,2,February
+2018-02-03,japanese restaurant,57.02,debit,Restaurants,Platinum Card,2018-02,2018,2,February
+2018-02-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-02,2018,2,February
+2018-02-05,credit card payment,145.14,credit,Credit Card Payment,Platinum Card,2018-02,2018,2,February
+2018-02-06,credit card payment,154.13,credit,Credit Card Payment,Silver Card,2018-02,2018,2,February
+2018-02-07,credit card payment,154.13,debit,Credit Card Payment,Checking,2018-02,2018,2,February
+2018-02-07,gas company,65.0,debit,Utilities,Checking,2018-02,2018,2,February
+2018-02-09,barbershop,30.0,debit,Haircut,Platinum Card,2018-02,2018,2,February
+2018-02-09,spotify,10.69,debit,Music,Platinum Card,2018-02,2018,2,February
+2018-02-10,bojangles,10.66,debit,Fast Food,Platinum Card,2018-02,2018,2,February
+2018-02-11,fancy restaurant,106.8,debit,Restaurants,Platinum Card,2018-02,2018,2,February
+2018-02-12,shell,36.47,debit,Gas & Fuel,Silver Card,2018-02,2018,2,February
+2018-02-12,phone company,89.52,debit,Mobile Phone,Checking,2018-02,2018,2,February
+2018-02-14,brewing company,14.0,debit,Alcohol & Bars,Silver Card,2018-02,2018,2,February
+2018-02-15,american tavern,10.0,debit,Restaurants,Platinum Card,2018-02,2018,2,February
+2018-02-15,power company,60.0,debit,Utilities,Checking,2018-02,2018,2,February
+2018-02-16,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-02,2018,2,February
+2018-02-16,brunch restaurant,8.0,debit,Restaurants,Silver Card,2018-02,2018,2,February
+2018-02-16,city water charges,35.0,debit,Utilities,Checking,2018-02,2018,2,February
+2018-02-20,grocery store,35.95,debit,Groceries,Silver Card,2018-02,2018,2,February
+2018-02-20,mexican restaurant,23.51,debit,Restaurants,Silver Card,2018-02,2018,2,February
+2018-02-21,starbucks,2.0,debit,Coffee Shops,Platinum Card,2018-02,2018,2,February
+2018-02-22,starbucks,4.0,debit,Coffee Shops,Silver Card,2018-02,2018,2,February
+2018-02-26,credit card payment,765.37,credit,Credit Card Payment,Platinum Card,2018-02,2018,2,February
+2018-02-26,credit card payment,156.11,credit,Credit Card Payment,Silver Card,2018-02,2018,2,February
+2018-02-26,credit card payment,765.37,debit,Credit Card Payment,Checking,2018-02,2018,2,February
+2018-02-26,internet service provider,74.99,debit,Internet,Checking,2018-02,2018,2,February
+2018-02-26,american tavern,85.52,debit,Restaurants,Silver Card,2018-02,2018,2,February
+2018-02-26,gas station,32.21,debit,Gas & Fuel,Silver Card,2018-02,2018,2,February
+2018-02-27,credit card payment,156.11,debit,Credit Card Payment,Checking,2018-02,2018,2,February
+2018-03-01,grocery store,32.07,debit,Groceries,Silver Card,2018-03,2018,3,March
+2018-03-01,amazon,13.13,debit,Shopping,Platinum Card,2018-03,2018,3,March
+2018-03-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-03,2018,3,March
+2018-03-02,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-03,2018,3,March
+2018-03-03,grocery store,23.74,debit,Groceries,Silver Card,2018-03,2018,3,March
+2018-03-04,grocery store,10.69,debit,Groceries,Platinum Card,2018-03,2018,3,March
+2018-03-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-03,2018,3,March
+2018-03-04,bbq restaurant,42.24,debit,Restaurants,Platinum Card,2018-03,2018,3,March
+2018-03-05,starbucks,3.0,debit,Coffee Shops,Platinum Card,2018-03,2018,3,March
+2018-03-05,credit card payment,761.59,credit,Credit Card Payment,Silver Card,2018-03,2018,3,March
+2018-03-05,credit card payment,761.59,debit,Credit Card Payment,Checking,2018-03,2018,3,March
+2018-03-07,starbucks,3.5,debit,Coffee Shops,Platinum Card,2018-03,2018,3,March
+2018-03-08,bp,34.9,debit,Gas & Fuel,Platinum Card,2018-03,2018,3,March
+2018-03-08,gas company,52.0,debit,Utilities,Checking,2018-03,2018,3,March
+2018-03-09,grocery store,20.72,debit,Groceries,Platinum Card,2018-03,2018,3,March
+2018-03-09,grocery store,5.09,debit,Groceries,Platinum Card,2018-03,2018,3,March
+2018-03-09,spotify,10.69,debit,Music,Platinum Card,2018-03,2018,3,March
+2018-03-12,grocery store,19.35,debit,Groceries,Platinum Card,2018-03,2018,3,March
+2018-03-12,phone company,89.52,debit,Mobile Phone,Checking,2018-03,2018,3,March
+2018-03-13,amazon,45.75,debit,Shopping,Platinum Card,2018-03,2018,3,March
+2018-03-14,grocery store,22.5,debit,Groceries,Platinum Card,2018-03,2018,3,March
+2018-03-14,brunch restaurant,8.49,debit,Restaurants,Platinum Card,2018-03,2018,3,March
+2018-03-15,starbucks,3.5,debit,Coffee Shops,Platinum Card,2018-03,2018,3,March
+2018-03-15,power company,60.0,debit,Utilities,Checking,2018-03,2018,3,March
+2018-03-16,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-03,2018,3,March
+2018-03-17,brewing company,19.5,debit,Alcohol & Bars,Silver Card,2018-03,2018,3,March
+2018-03-17,pizza place,23.34,debit,Fast Food,Platinum Card,2018-03,2018,3,March
+2018-03-19,mediterranean restaurant,36.48,debit,Restaurants,Silver Card,2018-03,2018,3,March
+2018-03-19,city water charges,35.0,debit,Utilities,Checking,2018-03,2018,3,March
+2018-03-20,amazon,14.97,debit,Shopping,Platinum Card,2018-03,2018,3,March
+2018-03-22,bp,30.55,debit,Gas & Fuel,Silver Card,2018-03,2018,3,March
+2018-03-23,credit card payment,559.91,credit,Credit Card Payment,Platinum Card,2018-03,2018,3,March
+2018-03-23,credit card payment,559.91,debit,Credit Card Payment,Checking,2018-03,2018,3,March
+2018-03-23,grocery store,11.76,debit,Groceries,Silver Card,2018-03,2018,3,March
+2018-03-26,internet service provider,74.99,debit,Internet,Checking,2018-03,2018,3,March
+2018-03-28,grocery store,16.06,debit,Groceries,Silver Card,2018-03,2018,3,March
+2018-03-28,pizza place,24.98,debit,Restaurants,Silver Card,2018-03,2018,3,March
+2018-03-29,steakhouse,17.64,debit,Restaurants,Silver Card,2018-03,2018,3,March
+2018-03-30,grocery store,9.09,debit,Groceries,Silver Card,2018-03,2018,3,March
+2018-03-30,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-03,2018,3,March
+2018-03-31,belgian restaurant,38.32,debit,Restaurants,Platinum Card,2018-03,2018,3,March
+2018-03-31,chili's,24.74,debit,Restaurants,Platinum Card,2018-03,2018,3,March
+2018-03-31,greek restaurant,41.16,debit,Restaurants,Silver Card,2018-03,2018,3,March
+2018-04-01,grocery store,80.79,debit,Groceries,Platinum Card,2018-04,2018,4,April
+2018-04-01,brewing company,59.48,debit,Restaurants,Platinum Card,2018-04,2018,4,April
+2018-04-01,amazon,13.13,debit,Shopping,Platinum Card,2018-04,2018,4,April
+2018-04-02,credit card payment,817.14,credit,Credit Card Payment,Silver Card,2018-04,2018,4,April
+2018-04-02,credit card payment,817.14,debit,Credit Card Payment,Checking,2018-04,2018,4,April
+2018-04-02,grocery store,82.36,debit,Groceries,Platinum Card,2018-04,2018,4,April
+2018-04-02,hardware store,13.89,debit,Home Improvement,Platinum Card,2018-04,2018,4,April
+2018-04-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-04,2018,4,April
+2018-04-03,amazon video,6.41,debit,Movies & Dvds,Platinum Card,2018-04,2018,4,April
+2018-04-04,credit card payment,363.08,credit,Credit Card Payment,Platinum Card,2018-04,2018,4,April
+2018-04-04,credit card payment,363.08,debit,Credit Card Payment,Checking,2018-04,2018,4,April
+2018-04-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-04,2018,4,April
+2018-04-06,chevron,4.58,debit,Gas & Fuel,Platinum Card,2018-04,2018,4,April
+2018-04-06,tiny deli,9.76,debit,Restaurants,Platinum Card,2018-04,2018,4,April
+2018-04-08,irish pub,22.0,debit,Restaurants,Platinum Card,2018-04,2018,4,April
+2018-04-09,blue sky market,6.48,debit,Groceries,Silver Card,2018-04,2018,4,April
+2018-04-09,spotify,10.69,debit,Music,Platinum Card,2018-04,2018,4,April
+2018-04-09,gas company,30.0,debit,Utilities,Checking,2018-04,2018,4,April
+2018-04-11,phone company,89.52,debit,Mobile Phone,Checking,2018-04,2018,4,April
+2018-04-12,starbucks,7.0,debit,Coffee Shops,Platinum Card,2018-04,2018,4,April
+2018-04-12,barbershop,30.0,debit,Haircut,Platinum Card,2018-04,2018,4,April
+2018-04-13,bp,37.98,debit,Gas & Fuel,Platinum Card,2018-04,2018,4,April
+2018-04-13,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-04,2018,4,April
+2018-04-13,american tavern,10.66,debit,Restaurants,Platinum Card,2018-04,2018,4,April
+2018-04-14,hardware store,11.61,debit,Home Improvement,Platinum Card,2018-04,2018,4,April
+2018-04-14,american tavern,41.0,debit,Restaurants,Platinum Card,2018-04,2018,4,April
+2018-04-16,state farm,75.0,debit,Auto Insurance,Checking,2018-04,2018,4,April
+2018-04-16,city water charges,35.0,debit,Utilities,Checking,2018-04,2018,4,April
+2018-04-18,power company,60.0,debit,Utilities,Checking,2018-04,2018,4,April
+2018-04-20,thai restaurant,24.22,debit,Restaurants,Silver Card,2018-04,2018,4,April
+2018-04-21,grocery store,4.32,debit,Groceries,Silver Card,2018-04,2018,4,April
+2018-04-21,american tavern,35.15,debit,Restaurants,Silver Card,2018-04,2018,4,April
+2018-04-22,grocery store,21.32,debit,Groceries,Platinum Card,2018-04,2018,4,April
+2018-04-23,hardware store,42.7,debit,Home Improvement,Silver Card,2018-04,2018,4,April
+2018-04-24,hardware store,224.7,debit,Home Improvement,Platinum Card,2018-04,2018,4,April
+2018-04-24,amazon,41.34,debit,Shopping,Platinum Card,2018-04,2018,4,April
+2018-04-25,hardware store,210.79,debit,Home Improvement,Silver Card,2018-04,2018,4,April
+2018-04-25,internet service provider,74.99,debit,Internet,Checking,2018-04,2018,4,April
+2018-04-26,credit card payment,769.72,credit,Credit Card Payment,Silver Card,2018-04,2018,4,April
+2018-04-26,credit card payment,1216.94,credit,Credit Card Payment,Platinum Card,2018-04,2018,4,April
+2018-04-26,credit card payment,1216.94,debit,Credit Card Payment,Checking,2018-04,2018,4,April
+2018-04-27,credit card payment,769.72,debit,Credit Card Payment,Checking,2018-04,2018,4,April
+2018-04-27,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-04,2018,4,April
+2018-04-28,grocery store,22.98,debit,Groceries,Silver Card,2018-04,2018,4,April
+2018-04-29,quiktrip,39.0,debit,Gas & Fuel,Platinum Card,2018-04,2018,4,April
+2018-04-29,grocery store,51.05,debit,Groceries,Platinum Card,2018-04,2018,4,April
+2018-04-29,hardware store,68.47,debit,Home Improvement,Platinum Card,2018-04,2018,4,April
+2018-04-30,grocery store,5.09,debit,Groceries,Platinum Card,2018-04,2018,4,April
+2018-05-01,amazon,13.13,debit,Shopping,Platinum Card,2018-05,2018,5,May
+2018-05-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-05,2018,5,May
+2018-05-03,amazon,49.72,debit,Shopping,Platinum Card,2018-05,2018,5,May
+2018-05-04,grocery store,42.23,debit,Groceries,Platinum Card,2018-05,2018,5,May
+2018-05-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-05,2018,5,May
+2018-05-05,bojangles,7.27,debit,Fast Food,Platinum Card,2018-05,2018,5,May
+2018-05-05,pizza place,20.52,debit,Fast Food,Platinum Card,2018-05,2018,5,May
+2018-05-06,hardware store,22.37,debit,Home Improvement,Platinum Card,2018-05,2018,5,May
+2018-05-06,amazon,117.69,debit,Shopping,Platinum Card,2018-05,2018,5,May
+2018-05-09,credit card payment,601.4,credit,Credit Card Payment,Platinum Card,2018-05,2018,5,May
+2018-05-09,credit card payment,601.4,debit,Credit Card Payment,Checking,2018-05,2018,5,May
+2018-05-09,spotify,10.69,debit,Music,Platinum Card,2018-05,2018,5,May
+2018-05-09,gas company,30.0,debit,Utilities,Checking,2018-05,2018,5,May
+2018-05-10,phone company,111.18,debit,Mobile Phone,Checking,2018-05,2018,5,May
+2018-05-11,grocery store,57.32,debit,Groceries,Platinum Card,2018-05,2018,5,May
+2018-05-11,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-05,2018,5,May
+2018-05-11,mike's construction co.,8000.0,debit,Home Improvement,Checking,2018-05,2018,5,May
+2018-05-12,liquor store,27.77,debit,Alcohol & Bars,Platinum Card,2018-05,2018,5,May
+2018-05-12,shell,33.3,debit,Gas & Fuel,Platinum Card,2018-05,2018,5,May
+2018-05-12,fancy restaurant,78.0,debit,Restaurants,Platinum Card,2018-05,2018,5,May
+2018-05-14,grocery store,67.63,debit,Groceries,Silver Card,2018-05,2018,5,May
+2018-05-15,power company,60.0,debit,Utilities,Checking,2018-05,2018,5,May
+2018-05-17,barbershop,29.0,debit,Haircut,Silver Card,2018-05,2018,5,May
+2018-05-17,city water charges,35.0,debit,Utilities,Checking,2018-05,2018,5,May
+2018-05-18,state farm,75.0,debit,Auto Insurance,Checking,2018-05,2018,5,May
+2018-05-18,amazon,6.41,debit,Shopping,Platinum Card,2018-05,2018,5,May
+2018-05-19,credit card payment,207.08,credit,Credit Card Payment,Platinum Card,2018-05,2018,5,May
+2018-05-19,grocery store,31.0,debit,Groceries,Silver Card,2018-05,2018,5,May
+2018-05-19,greek restaurant,23.26,debit,Restaurants,Silver Card,2018-05,2018,5,May
+2018-05-21,credit card payment,283.07,credit,Credit Card Payment,Silver Card,2018-05,2018,5,May
+2018-05-21,thai restaurant,26.04,debit,Restaurants,Silver Card,2018-05,2018,5,May
+2018-05-21,amazon,32.5,debit,Shopping,Platinum Card,2018-05,2018,5,May
+2018-05-22,credit card payment,283.07,debit,Credit Card Payment,Checking,2018-05,2018,5,May
+2018-05-24,bp,39.44,debit,Gas & Fuel,Silver Card,2018-05,2018,5,May
+2018-05-25,internet service provider,74.99,debit,Internet,Checking,2018-05,2018,5,May
+2018-05-25,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-05,2018,5,May
+2018-05-28,movie theater,9.62,debit,Entertainment,Silver Card,2018-05,2018,5,May
+2018-05-28,grocery store,91.03,debit,Groceries,Silver Card,2018-05,2018,5,May
+2018-05-29,movie theater,20.0,debit,Movies & Dvds,Silver Card,2018-05,2018,5,May
+2018-05-29,movie theater,6.25,debit,Movies & Dvds,Silver Card,2018-05,2018,5,May
+2018-06-01,bp,38.63,debit,Gas & Fuel,Platinum Card,2018-06,2018,6,June
+2018-06-01,grocery store,6.11,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-01,amazon,13.13,debit,Shopping,Platinum Card,2018-06,2018,6,June
+2018-06-02,credit card payment,235.18,credit,Credit Card Payment,Silver Card,2018-06,2018,6,June
+2018-06-02,credit card payment,466.36,credit,Credit Card Payment,Platinum Card,2018-06,2018,6,June
+2018-06-03,italian restaurant,65.81,debit,Restaurants,Platinum Card,2018-06,2018,6,June
+2018-06-04,credit card payment,235.18,debit,Credit Card Payment,Checking,2018-06,2018,6,June
+2018-06-04,grocery store,24.12,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-04,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-06,2018,6,June
+2018-06-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-06,2018,6,June
+2018-06-06,starbucks,4.0,debit,Coffee Shops,Platinum Card,2018-06,2018,6,June
+2018-06-08,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-06,2018,6,June
+2018-06-08,gas company,30.0,debit,Utilities,Checking,2018-06,2018,6,June
+2018-06-09,chick-fil-a,16.18,debit,Fast Food,Platinum Card,2018-06,2018,6,June
+2018-06-09,grocery store,9.56,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-09,spotify,10.69,debit,Music,Platinum Card,2018-06,2018,6,June
+2018-06-10,grocery store,46.01,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-12,grocery store,12.55,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-12,phone company,89.46,debit,Mobile Phone,Checking,2018-06,2018,6,June
+2018-06-14,credit card payment,283.44,credit,Credit Card Payment,Platinum Card,2018-06,2018,6,June
+2018-06-14,credit card payment,283.44,debit,Credit Card Payment,Checking,2018-06,2018,6,June
+2018-06-14,grocery store,7.02,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-15,power company,60.0,debit,Utilities,Checking,2018-06,2018,6,June
+2018-06-16,starbucks,3.0,debit,Coffee Shops,Platinum Card,2018-06,2018,6,June
+2018-06-16,pizza place,22.66,debit,Fast Food,Platinum Card,2018-06,2018,6,June
+2018-06-16,grocery store,13.9,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-18,city water charges,35.0,debit,Utilities,Checking,2018-06,2018,6,June
+2018-06-19,shell,38.52,debit,Gas & Fuel,Platinum Card,2018-06,2018,6,June
+2018-06-19,grocery store,2.69,debit,Groceries,Platinum Card,2018-06,2018,6,June
+2018-06-20,state farm,75.0,debit,Auto Insurance,Checking,2018-06,2018,6,June
+2018-06-20,credit card payment,89.45,credit,Credit Card Payment,Silver Card,2018-06,2018,6,June
+2018-06-20,barbershop,30.0,debit,Haircut,Silver Card,2018-06,2018,6,June
+2018-06-21,credit card payment,89.45,debit,Credit Card Payment,Checking,2018-06,2018,6,June
+2018-06-22,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-06,2018,6,June
+2018-06-23,brunch restaurant,8.5,debit,Restaurants,Silver Card,2018-06,2018,6,June
+2018-06-23,amazon,74.97,debit,Shopping,Platinum Card,2018-06,2018,6,June
+2018-06-25,credit card payment,942.76,credit,Credit Card Payment,Platinum Card,2018-06,2018,6,June
+2018-06-25,credit card payment,942.76,debit,Credit Card Payment,Checking,2018-06,2018,6,June
+2018-06-25,internet service provider,74.99,debit,Internet,Checking,2018-06,2018,6,June
+2018-06-26,grocery store,9.62,debit,Groceries,Silver Card,2018-06,2018,6,June
+2018-06-27,starbucks,3.5,debit,Coffee Shops,Silver Card,2018-06,2018,6,June
+2018-06-27,pizza place,22.66,debit,Fast Food,Platinum Card,2018-06,2018,6,June
+2018-06-28,grocery store,7.57,debit,Groceries,Silver Card,2018-06,2018,6,June
+2018-07-01,amazon,13.13,debit,Shopping,Platinum Card,2018-07,2018,7,July
+2018-07-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-07,2018,7,July
+2018-07-02,movie theater,25.0,debit,Movies & Dvds,Silver Card,2018-07,2018,7,July
+2018-07-02,american tavern,36.44,debit,Restaurants,Silver Card,2018-07,2018,7,July
+2018-07-04,bp,34.48,debit,Gas & Fuel,Silver Card,2018-07,2018,7,July
+2018-07-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-07,2018,7,July
+2018-07-05,grocery store,44.25,debit,Groceries,Silver Card,2018-07,2018,7,July
+2018-07-05,amazon,212.32,debit,Shopping,Platinum Card,2018-07,2018,7,July
+2018-07-06,amazon video,6.41,debit,Movies & Dvds,Platinum Card,2018-07,2018,7,July
+2018-07-06,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-07,2018,7,July
+2018-07-08,credit card payment,259.87,credit,Credit Card Payment,Platinum Card,2018-07,2018,7,July
+2018-07-09,credit card payment,242.16,credit,Credit Card Payment,Silver Card,2018-07,2018,7,July
+2018-07-09,credit card payment,259.87,debit,Credit Card Payment,Checking,2018-07,2018,7,July
+2018-07-09,spotify,10.69,debit,Music,Platinum Card,2018-07,2018,7,July
+2018-07-10,credit card payment,242.16,debit,Credit Card Payment,Checking,2018-07,2018,7,July
+2018-07-10,grocery store,5.39,debit,Groceries,Silver Card,2018-07,2018,7,July
+2018-07-10,gas company,30.0,debit,Utilities,Checking,2018-07,2018,7,July
+2018-07-11,phone company,89.46,debit,Mobile Phone,Checking,2018-07,2018,7,July
+2018-07-14,go mart,33.51,debit,Gas & Fuel,Silver Card,2018-07,2018,7,July
+2018-07-15,circle k,36.24,debit,Gas & Fuel,Platinum Card,2018-07,2018,7,July
+2018-07-17,wendy's,15.23,debit,Fast Food,Silver Card,2018-07,2018,7,July
+2018-07-17,city water charges,35.0,debit,Utilities,Checking,2018-07,2018,7,July
+2018-07-17,power company,60.0,debit,Utilities,Checking,2018-07,2018,7,July
+2018-07-18,irish restaurant,28.54,debit,Alcohol & Bars,Platinum Card,2018-07,2018,7,July
+2018-07-18,state farm,75.0,debit,Auto Insurance,Checking,2018-07,2018,7,July
+2018-07-20,credit card payment,61.43,credit,Credit Card Payment,Silver Card,2018-07,2018,7,July
+2018-07-20,credit card payment,102.88,credit,Credit Card Payment,Platinum Card,2018-07,2018,7,July
+2018-07-20,credit card payment,102.88,debit,Credit Card Payment,Checking,2018-07,2018,7,July
+2018-07-20,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-07,2018,7,July
+2018-07-21,grocery store,28.93,debit,Groceries,Platinum Card,2018-07,2018,7,July
+2018-07-21,barbershop,30.0,debit,Haircut,Platinum Card,2018-07,2018,7,July
+2018-07-23,credit card payment,61.43,debit,Credit Card Payment,Checking,2018-07,2018,7,July
+2018-07-23,starbucks,9.58,debit,Fast Food,Platinum Card,2018-07,2018,7,July
+2018-07-24,american tavern,26.59,debit,Restaurants,Platinum Card,2018-07,2018,7,July
+2018-07-25,internet service provider,74.99,debit,Internet,Checking,2018-07,2018,7,July
+2018-07-26,conoco,33.67,debit,Gas & Fuel,Silver Card,2018-07,2018,7,July
+2018-07-28,grocery store,7.61,debit,Groceries,Silver Card,2018-07,2018,7,July
+2018-07-30,american tavern,34.38,debit,Restaurants,Silver Card,2018-07,2018,7,July
+2018-07-31,brewing company,6.6,debit,Alcohol & Bars,Silver Card,2018-07,2018,7,July
+2018-08-01,amazon,13.13,debit,Shopping,Platinum Card,2018-08,2018,8,August
+2018-08-02,credit card payment,816.27,credit,Credit Card Payment,Platinum Card,2018-08,2018,8,August
+2018-08-02,shell,40.44,debit,Gas & Fuel,Silver Card,2018-08,2018,8,August
+2018-08-02,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-08,2018,8,August
+2018-08-03,grocery store,6.27,debit,Groceries,Silver Card,2018-08,2018,8,August
+2018-08-03,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-08,2018,8,August
+2018-08-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-08,2018,8,August
+2018-08-06,amazon,76.47,debit,Shopping,Platinum Card,2018-08,2018,8,August
+2018-08-09,spotify,10.69,debit,Music,Platinum Card,2018-08,2018,8,August
+2018-08-09,gas company,30.0,debit,Utilities,Checking,2018-08,2018,8,August
+2018-08-10,phone company,89.4,debit,Mobile Phone,Checking,2018-08,2018,8,August
+2018-08-11,chick-fil-a,13.67,debit,Fast Food,Platinum Card,2018-08,2018,8,August
+2018-08-11,valero,33.66,debit,Gas & Fuel,Platinum Card,2018-08,2018,8,August
+2018-08-15,credit card payment,269.56,credit,Credit Card Payment,Silver Card,2018-08,2018,8,August
+2018-08-15,credit card payment,159.38,credit,Credit Card Payment,Platinum Card,2018-08,2018,8,August
+2018-08-15,shell,41.07,debit,Gas & Fuel,Platinum Card,2018-08,2018,8,August
+2018-08-15,grocery store,5.64,debit,Groceries,Platinum Card,2018-08,2018,8,August
+2018-08-15,power company,60.0,debit,Utilities,Checking,2018-08,2018,8,August
+2018-08-16,credit card payment,269.56,debit,Credit Card Payment,Checking,2018-08,2018,8,August
+2018-08-16,city water charges,35.0,debit,Utilities,Checking,2018-08,2018,8,August
+2018-08-17,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-08,2018,8,August
+2018-08-17,amazon,14.98,debit,Shopping,Platinum Card,2018-08,2018,8,August
+2018-08-18,amazon,23.47,debit,Shopping,Platinum Card,2018-08,2018,8,August
+2018-08-20,state farm,75.0,debit,Auto Insurance,Checking,2018-08,2018,8,August
+2018-08-21,credit card payment,34.18,credit,Credit Card Payment,Silver Card,2018-08,2018,8,August
+2018-08-21,credit card payment,99.76,credit,Credit Card Payment,Platinum Card,2018-08,2018,8,August
+2018-08-21,credit card payment,99.76,debit,Credit Card Payment,Checking,2018-08,2018,8,August
+2018-08-22,credit card payment,34.18,debit,Credit Card Payment,Checking,2018-08,2018,8,August
+2018-08-24,american tavern,42.31,debit,Restaurants,Platinum Card,2018-08,2018,8,August
+2018-08-27,internet service provider,74.99,debit,Internet,Checking,2018-08,2018,8,August
+2018-08-30,shell,35.65,debit,Gas & Fuel,Platinum Card,2018-08,2018,8,August
+2018-08-31,grocery store,11.64,debit,Groceries,Platinum Card,2018-08,2018,8,August
+2018-08-31,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-08,2018,8,August
+2018-09-01,brewing company,47.4,debit,Alcohol & Bars,Platinum Card,2018-09,2018,9,September
+2018-09-01,amazon,13.13,debit,Shopping,Platinum Card,2018-09,2018,9,September
+2018-09-02,amazon,109.83,debit,Shopping,Platinum Card,2018-09,2018,9,September
+2018-09-04,credit card payment,687.29,credit,Credit Card Payment,Platinum Card,2018-09,2018,9,September
+2018-09-04,credit card payment,687.29,debit,Credit Card Payment,Checking,2018-09,2018,9,September
+2018-09-04,mortgage payment,1247.44,debit,Mortgage & Rent,Checking,2018-09,2018,9,September
+2018-09-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-09,2018,9,September
+2018-09-07,gas company,30.0,debit,Utilities,Checking,2018-09,2018,9,September
+2018-09-09,brewing company,18.0,debit,Alcohol & Bars,Platinum Card,2018-09,2018,9,September
+2018-09-09,spotify,10.69,debit,Music,Platinum Card,2018-09,2018,9,September
+2018-09-11,bp,38.86,debit,Gas & Fuel,Platinum Card,2018-09,2018,9,September
+2018-09-11,grocery store,7.87,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-12,grocery store,47.16,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-12,phone company,89.4,debit,Mobile Phone,Checking,2018-09,2018,9,September
+2018-09-13,grocery store,5.64,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-14,credit card payment,134.34,credit,Credit Card Payment,Platinum Card,2018-09,2018,9,September
+2018-09-14,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-09,2018,9,September
+2018-09-17,grocery store,10.17,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-17,grocery store,8.8,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-17,city water charges,35.0,debit,Utilities,Checking,2018-09,2018,9,September
+2018-09-18,grocery store,4.32,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-18,power company,60.0,debit,Utilities,Checking,2018-09,2018,9,September
+2018-09-19,state farm,75.0,debit,Auto Insurance,Checking,2018-09,2018,9,September
+2018-09-19,barbershop,30.0,debit,Haircut,Platinum Card,2018-09,2018,9,September
+2018-09-20,amazon,47.38,debit,Shopping,Platinum Card,2018-09,2018,9,September
+2018-09-22,hardware store,69.4,debit,Home Improvement,Platinum Card,2018-09,2018,9,September
+2018-09-22,hardware store,6.83,debit,Home Improvement,Platinum Card,2018-09,2018,9,September
+2018-09-25,internet service provider,74.99,debit,Internet,Checking,2018-09,2018,9,September
+2018-09-25,sushi restaurant,48.64,debit,Restaurants,Silver Card,2018-09,2018,9,September
+2018-09-26,starbucks,5.0,debit,Coffee Shops,Platinum Card,2018-09,2018,9,September
+2018-09-26,exxon,38.0,debit,Gas & Fuel,Silver Card,2018-09,2018,9,September
+2018-09-27,valero,40.71,debit,Gas & Fuel,Platinum Card,2018-09,2018,9,September
+2018-09-28,credit card payment,128.12,credit,Credit Card Payment,Silver Card,2018-09,2018,9,September
+2018-09-28,credit card payment,284.96,credit,Credit Card Payment,Platinum Card,2018-09,2018,9,September
+2018-09-28,credit card payment,284.96,debit,Credit Card Payment,Checking,2018-09,2018,9,September
+2018-09-28,grocery store,13.36,debit,Groceries,Platinum Card,2018-09,2018,9,September
+2018-09-28,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-09,2018,9,September
+2018-09-29,greek restaurant,23.26,debit,Restaurants,Platinum Card,2018-09,2018,9,September
+2018-09-29,german restaurant,46.7,debit,Restaurants,Platinum Card,2018-09,2018,9,September
+2018-10-01,starbucks,3.0,debit,Coffee Shops,Platinum Card,2018-10,2018,10,October
+2018-10-01,credit card payment,128.12,debit,Credit Card Payment,Checking,2018-10,2018,10,October
+2018-10-01,grocery store,15.66,debit,Groceries,Platinum Card,2018-10,2018,10,October
+2018-10-01,amazon,13.13,debit,Shopping,Platinum Card,2018-10,2018,10,October
+2018-10-02,credit card payment,124.03,credit,Credit Card Payment,Platinum Card,2018-10,2018,10,October
+2018-10-02,credit card payment,124.03,debit,Credit Card Payment,Checking,2018-10,2018,10,October
+2018-10-02,mortgage payment,1209.18,debit,Mortgage & Rent,Checking,2018-10,2018,10,October
+2018-10-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-10,2018,10,October
+2018-10-06,american tavern,27.0,debit,Restaurants,Silver Card,2018-10,2018,10,October
+2018-10-08,shell,38.06,debit,Gas & Fuel,Silver Card,2018-10,2018,10,October
+2018-10-08,hardware store,80.65,debit,Home Improvement,Silver Card,2018-10,2018,10,October
+2018-10-08,hardware store,31.2,debit,Home Improvement,Silver Card,2018-10,2018,10,October
+2018-10-09,spotify,10.69,debit,Music,Platinum Card,2018-10,2018,10,October
+2018-10-09,amazon,19.98,debit,Shopping,Platinum Card,2018-10,2018,10,October
+2018-10-09,gas company,30.0,debit,Utilities,Checking,2018-10,2018,10,October
+2018-10-10,grocery store,53.68,debit,Groceries,Silver Card,2018-10,2018,10,October
+2018-10-11,phone company,89.4,debit,Mobile Phone,Checking,2018-10,2018,10,October
+2018-10-12,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-10,2018,10,October
+2018-10-16,power company,60.0,debit,Utilities,Checking,2018-10,2018,10,October
+2018-10-17,city water charges,35.0,debit,Utilities,Checking,2018-10,2018,10,October
+2018-10-18,state farm,75.0,debit,Auto Insurance,Checking,2018-10,2018,10,October
+2018-10-18,grocery store,33.55,debit,Groceries,Platinum Card,2018-10,2018,10,October
+2018-10-18,hardware store,45.24,debit,Home Improvement,Platinum Card,2018-10,2018,10,October
+2018-10-18,brunch restaurant,8.0,debit,Restaurants,Platinum Card,2018-10,2018,10,October
+2018-10-21,credit card payment,544.37,credit,Credit Card Payment,Platinum Card,2018-10,2018,10,October
+2018-10-22,credit card payment,353.83,credit,Credit Card Payment,Silver Card,2018-10,2018,10,October
+2018-10-22,credit card payment,353.83,debit,Credit Card Payment,Checking,2018-10,2018,10,October
+2018-10-22,bp,34.66,debit,Gas & Fuel,Platinum Card,2018-10,2018,10,October
+2018-10-23,grocery store,7.57,debit,Groceries,Platinum Card,2018-10,2018,10,October
+2018-10-25,internet service provider,74.99,debit,Internet,Checking,2018-10,2018,10,October
+2018-10-25,amazon,29.98,debit,Shopping,Platinum Card,2018-10,2018,10,October
+2018-10-26,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-10,2018,10,October
+2018-10-27,american tavern,25.4,debit,Restaurants,Silver Card,2018-10,2018,10,October
+2018-10-28,brewing company,12.71,debit,Alcohol & Bars,Platinum Card,2018-10,2018,10,October
+2018-10-28,seafood restaurant,14.75,debit,Food & Dining,Platinum Card,2018-10,2018,10,October
+2018-10-28,grocery store,92.49,debit,Groceries,Platinum Card,2018-10,2018,10,October
+2018-10-28,italian restaurant,54.0,debit,Restaurants,Platinum Card,2018-10,2018,10,October
+2018-10-31,grocery store,5.64,debit,Groceries,Platinum Card,2018-10,2018,10,October
+2018-11-01,amazon,13.13,debit,Shopping,Platinum Card,2018-11,2018,11,November
+2018-11-02,credit card payment,262.51,credit,Credit Card Payment,Platinum Card,2018-11,2018,11,November
+2018-11-02,credit card payment,262.51,debit,Credit Card Payment,Checking,2018-11,2018,11,November
+2018-11-02,mortgage payment,1209.18,debit,Mortgage & Rent,Checking,2018-11,2018,11,November
+2018-11-03,pizza place,23.66,debit,Fast Food,Platinum Card,2018-11,2018,11,November
+2018-11-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-11,2018,11,November
+2018-11-05,shell,36.51,debit,Gas & Fuel,Platinum Card,2018-11,2018,11,November
+2018-11-06,amazon,53.95,debit,Shopping,Platinum Card,2018-11,2018,11,November
+2018-11-06,gas company,30.0,debit,Utilities,Checking,2018-11,2018,11,November
+2018-11-08,grocery store,5.64,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-09,spotify,10.69,debit,Music,Platinum Card,2018-11,2018,11,November
+2018-11-09,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-11,2018,11,November
+2018-11-10,brewing company,27.0,debit,Alcohol & Bars,Platinum Card,2018-11,2018,11,November
+2018-11-10,chick-fil-a,14.19,debit,Fast Food,Platinum Card,2018-11,2018,11,November
+2018-11-10,food truck,24.4,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-12,grocery store,10.18,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-12,american tavern,22.33,debit,Restaurants,Silver Card,2018-11,2018,11,November
+2018-11-13,grocery store,4.8,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-13,grocery store,37.43,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-13,grocery store,10.15,debit,Groceries,Platinum Card,2018-11,2018,11,November
+2018-11-13,phone company,89.54,debit,Mobile Phone,Checking,2018-11,2018,11,November
+2018-11-14,power company,60.0,debit,Utilities,Checking,2018-11,2018,11,November
+2018-11-16,city water charges,35.0,debit,Utilities,Checking,2018-11,2018,11,November
+2018-11-17,brewing company,22.8,debit,Alcohol & Bars,Platinum Card,2018-11,2018,11,November
+2018-11-17,hardware store,15.47,debit,Home Improvement,Platinum Card,2018-11,2018,11,November
+2018-11-17,hardware store,6.4,debit,Home Improvement,Platinum Card,2018-11,2018,11,November
+2018-11-17,greek restaurant,23.26,debit,Restaurants,Platinum Card,2018-11,2018,11,November
+2018-11-19,brewing company,20.0,debit,Alcohol & Bars,Silver Card,2018-11,2018,11,November
+2018-11-19,quiktrip,29.15,debit,Gas & Fuel,Silver Card,2018-11,2018,11,November
+2018-11-19,hardware store,10.02,debit,Home Improvement,Silver Card,2018-11,2018,11,November
+2018-11-20,state farm,75.0,debit,Auto Insurance,Checking,2018-11,2018,11,November
+2018-11-20,credit card payment,421.96,credit,Credit Card Payment,Platinum Card,2018-11,2018,11,November
+2018-11-21,grocery store,5.64,debit,Groceries,Silver Card,2018-11,2018,11,November
+2018-11-21,hardware store,37.41,debit,Home Improvement,Platinum Card,2018-11,2018,11,November
+2018-11-23,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-11,2018,11,November
+2018-11-26,american tavern,16.8,debit,Alcohol & Bars,Silver Card,2018-11,2018,11,November
+2018-11-26,internet service provider,74.99,debit,Internet,Checking,2018-11,2018,11,November
+2018-11-27,movie theater,17.0,debit,Movies & Dvds,Silver Card,2018-11,2018,11,November
+2018-11-27,american tavern,28.4,debit,Restaurants,Silver Card,2018-11,2018,11,November
+2018-11-29,credit card payment,582.99,credit,Credit Card Payment,Silver Card,2018-11,2018,11,November
+2018-11-29,credit card payment,751.5,credit,Credit Card Payment,Platinum Card,2018-11,2018,11,November
+2018-11-30,credit card payment,582.99,debit,Credit Card Payment,Checking,2018-11,2018,11,November
+2018-11-30,grocery store,6.27,debit,Groceries,Silver Card,2018-11,2018,11,November
+2018-12-01,grocery store,5.64,debit,Groceries,Silver Card,2018-12,2018,12,December
+2018-12-01,brunch restaurant,8.0,debit,Restaurants,Silver Card,2018-12,2018,12,December
+2018-12-01,amazon,13.13,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-03,bp,30.03,debit,Gas & Fuel,Silver Card,2018-12,2018,12,December
+2018-12-03,grocery store,148.15,debit,Groceries,Silver Card,2018-12,2018,12,December
+2018-12-03,mortgage payment,1209.18,debit,Mortgage & Rent,Checking,2018-12,2018,12,December
+2018-12-04,starbucks,3.0,debit,Coffee Shops,Silver Card,2018-12,2018,12,December
+2018-12-04,latin restaurant,20.65,debit,Fast Food,Platinum Card,2018-12,2018,12,December
+2018-12-04,netflix,11.76,debit,Movies & Dvds,Platinum Card,2018-12,2018,12,December
+2018-12-06,grocery store,21.38,debit,Groceries,Platinum Card,2018-12,2018,12,December
+2018-12-06,grocery store,13.48,debit,Groceries,Platinum Card,2018-12,2018,12,December
+2018-12-06,gas company,40.0,debit,Utilities,Checking,2018-12,2018,12,December
+2018-12-07,barbershop,30.0,debit,Haircut,Platinum Card,2018-12,2018,12,December
+2018-12-07,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-12,2018,12,December
+2018-12-08,grocery store,12.64,debit,Groceries,Platinum Card,2018-12,2018,12,December
+2018-12-09,spotify,10.69,debit,Music,Platinum Card,2018-12,2018,12,December
+2018-12-11,brunch restaurant,10.29,debit,Restaurants,Platinum Card,2018-12,2018,12,December
+2018-12-12,phone company,89.54,debit,Mobile Phone,Checking,2018-12,2018,12,December
+2018-12-13,thai restaurant,27.0,debit,Restaurants,Silver Card,2018-12,2018,12,December
+2018-12-14,grocery store,21.39,debit,Groceries,Silver Card,2018-12,2018,12,December
+2018-12-14,hardware store,17.1,debit,Home Improvement,Silver Card,2018-12,2018,12,December
+2018-12-14,power company,60.0,debit,Utilities,Checking,2018-12,2018,12,December
+2018-12-17,american tavern,63.0,debit,Food & Dining,Silver Card,2018-12,2018,12,December
+2018-12-17,bp,20.01,debit,Gas & Fuel,Silver Card,2018-12,2018,12,December
+2018-12-17,city water charges,35.0,debit,Utilities,Checking,2018-12,2018,12,December
+2018-12-18,starbucks,3.0,debit,Coffee Shops,Silver Card,2018-12,2018,12,December
+2018-12-18,credit card payment,311.02,credit,Credit Card Payment,Platinum Card,2018-12,2018,12,December
+2018-12-18,credit card payment,311.02,debit,Credit Card Payment,Checking,2018-12,2018,12,December
+2018-12-18,fancy restaurant,56.52,debit,Restaurants,Silver Card,2018-12,2018,12,December
+2018-12-18,amazon,49.99,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-18,amazon,41.72,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-18,amazon,24.3,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-19,state farm,75.0,debit,Auto Insurance,Checking,2018-12,2018,12,December
+2018-12-19,amazon,43.01,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-20,credit card payment,464.03,credit,Credit Card Payment,Silver Card,2018-12,2018,12,December
+2018-12-20,shell,30.38,debit,Gas & Fuel,Silver Card,2018-12,2018,12,December
+2018-12-21,credit card payment,464.03,debit,Credit Card Payment,Checking,2018-12,2018,12,December
+2018-12-21,biweekly paycheck,2000.0,credit,Paycheck,Checking,2018-12,2018,12,December
+2018-12-22,new york deli,21.38,debit,Fast Food,Platinum Card,2018-12,2018,12,December
+2018-12-22,hardware store,22.14,debit,Home Improvement,Platinum Card,2018-12,2018,12,December
+2018-12-23,hardware store,28.0,debit,Home Improvement,Platinum Card,2018-12,2018,12,December
+2018-12-24,hardware store,38.4,debit,Home Improvement,Platinum Card,2018-12,2018,12,December
+2018-12-26,chick-fil-a,56.07,debit,Fast Food,Platinum Card,2018-12,2018,12,December
+2018-12-26,shell,32.47,debit,Gas & Fuel,Platinum Card,2018-12,2018,12,December
+2018-12-26,shell,7.48,debit,Gas & Fuel,Platinum Card,2018-12,2018,12,December
+2018-12-26,internet service provider,75.99,debit,Internet,Checking,2018-12,2018,12,December
+2018-12-26,amazon,44.99,debit,Shopping,Platinum Card,2018-12,2018,12,December
+2018-12-28,brewing company,12.0,debit,Alcohol & Bars,Silver Card,2018-12,2018,12,December
+2018-12-29,brewing company,14.0,debit,Alcohol & Bars,Silver Card,2018-12,2018,12,December
+2018-12-29,credit card payment,860.05,credit,Credit Card Payment,Platinum Card,2018-12,2018,12,December
+2018-12-29,grocery store,55.04,debit,Groceries,Silver Card,2018-12,2018,12,December
+2019-01-01,amazon,13.09,debit,Shopping,Platinum Card,2019-01,2019,1,January
+2019-01-02,credit card payment,499.6,debit,Credit Card Payment,Checking,2019-01,2019,1,January
+2019-01-03,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-01,2019,1,January
+2019-01-03,amazon,42.1,debit,Shopping,Platinum Card,2019-01,2019,1,January
+2019-01-04,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-01,2019,1,January
+2019-01-05,american tavern,23.49,debit,Restaurants,Platinum Card,2019-01,2019,1,January
+2019-01-08,gas company,45.0,debit,Utilities,Checking,2019-01,2019,1,January
+2019-01-09,credit card payment,491.45,credit,Credit Card Payment,Platinum Card,2019-01,2019,1,January
+2019-01-09,credit card payment,491.45,debit,Credit Card Payment,Checking,2019-01,2019,1,January
+2019-01-09,credit card payment,281.84,debit,Credit Card Payment,Checking,2019-01,2019,1,January
+2019-01-09,spotify,10.69,debit,Music,Platinum Card,2019-01,2019,1,January
+2019-01-10,grocery store,58.79,debit,Groceries,Silver Card,2019-01,2019,1,January
+2019-01-10,barbershop,30.0,debit,Haircut,Silver Card,2019-01,2019,1,January
+2019-01-10,phone company,65.0,debit,Mobile Phone,Checking,2019-01,2019,1,January
+2019-01-14,shell,28.92,debit,Gas & Fuel,Silver Card,2019-01,2019,1,January
+2019-01-15,grocery store,6.06,debit,Groceries,Silver Card,2019-01,2019,1,January
+2019-01-16,city water charges,35.0,debit,Utilities,Checking,2019-01,2019,1,January
+2019-01-16,power company,60.0,debit,Utilities,Checking,2019-01,2019,1,January
+2019-01-18,state farm,75.0,debit,Auto Insurance,Checking,2019-01,2019,1,January
+2019-01-18,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-01,2019,1,January
+2019-01-21,credit card payment,277.99,credit,Credit Card Payment,Silver Card,2019-01,2019,1,January
+2019-01-22,credit card payment,277.99,debit,Credit Card Payment,Checking,2019-01,2019,1,January
+2019-01-24,grocery store,21.06,debit,Groceries,Silver Card,2019-01,2019,1,January
+2019-01-24,amazon,11.7,debit,Shopping,Platinum Card,2019-01,2019,1,January
+2019-01-24,amazon,4.21,debit,Shopping,Platinum Card,2019-01,2019,1,January
+2019-01-25,internet service provider,75.0,debit,Internet,Checking,2019-01,2019,1,January
+2019-01-31,credit card payment,1900.0,debit,Credit Card Payment,Checking,2019-01,2019,1,January
+2019-01-31,shell,31.32,debit,Gas & Fuel,Silver Card,2019-01,2019,1,January
+2019-02-01,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-02,2019,2,February
+2019-02-01,roadside diner,9.47,debit,Restaurants,Silver Card,2019-02,2019,2,February
+2019-02-01,amazon,13.09,debit,Shopping,Platinum Card,2019-02,2019,2,February
+2019-02-04,hardware store,86.97,debit,Home Improvement,Silver Card,2019-02,2019,2,February
+2019-02-04,netflix,11.76,debit,Television,Platinum Card,2019-02,2019,2,February
+2019-02-05,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-02,2019,2,February
+2019-02-07,gas company,65.0,debit,Utilities,Checking,2019-02,2019,2,February
+2019-02-08,starbucks,3.0,debit,Coffee Shops,Platinum Card,2019-02,2019,2,February
+2019-02-08,thai restaurant,27.47,debit,Restaurants,Platinum Card,2019-02,2019,2,February
+2019-02-09,spotify,10.69,debit,Music,Platinum Card,2019-02,2019,2,February
+2019-02-11,starbucks,3.0,debit,Coffee Shops,Platinum Card,2019-02,2019,2,February
+2019-02-11,credit card payment,133.95,debit,Credit Card Payment,Checking,2019-02,2019,2,February
+2019-02-11,bp,24.01,debit,Gas & Fuel,Platinum Card,2019-02,2019,2,February
+2019-02-12,grocery store,30.54,debit,Groceries,Platinum Card,2019-02,2019,2,February
+2019-02-12,phone company,65.0,debit,Mobile Phone,Checking,2019-02,2019,2,February
+2019-02-13,grocery store,8.21,debit,Groceries,Platinum Card,2019-02,2019,2,February
+2019-02-15,credit card payment,207.47,credit,Credit Card Payment,Platinum Card,2019-02,2019,2,February
+2019-02-15,credit card payment,207.47,debit,Credit Card Payment,Checking,2019-02,2019,2,February
+2019-02-15,grocery store,4.59,debit,Groceries,Platinum Card,2019-02,2019,2,February
+2019-02-15,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-02,2019,2,February
+2019-02-15,power company,60.0,debit,Utilities,Checking,2019-02,2019,2,February
+2019-02-16,brewing company,8.0,debit,Alcohol & Bars,Platinum Card,2019-02,2019,2,February
+2019-02-16,american tavern,32.75,debit,Restaurants,Platinum Card,2019-02,2019,2,February
+2019-02-16,amazon,37.45,debit,Shopping,Platinum Card,2019-02,2019,2,February
+2019-02-19,credit card payment,574.84,debit,Credit Card Payment,Checking,2019-02,2019,2,February
+2019-02-19,city water charges,35.0,debit,Utilities,Checking,2019-02,2019,2,February
+2019-02-20,state farm,75.0,debit,Auto Insurance,Checking,2019-02,2019,2,February
+2019-02-20,credit card payment,292.54,credit,Credit Card Payment,Silver Card,2019-02,2019,2,February
+2019-02-20,barbershop,30.0,debit,Haircut,Platinum Card,2019-02,2019,2,February
+2019-02-21,credit card payment,292.54,debit,Credit Card Payment,Checking,2019-02,2019,2,February
+2019-02-21,grocery store,46.96,debit,Groceries,Silver Card,2019-02,2019,2,February
+2019-02-25,bp,33.8,debit,Gas & Fuel,Silver Card,2019-02,2019,2,February
+2019-02-25,internet service provider,75.0,debit,Internet,Checking,2019-02,2019,2,February
+2019-02-27,roadside diner,25.77,debit,Restaurants,Silver Card,2019-02,2019,2,February
+2019-02-28,grocery store,32.07,debit,Groceries,Silver Card,2019-02,2019,2,February
+2019-03-01,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-03,2019,3,March
+2019-03-01,amazon,13.09,debit,Shopping,Platinum Card,2019-03,2019,3,March
+2019-03-04,grocery store,92.04,debit,Groceries,Silver Card,2019-03,2019,3,March
+2019-03-04,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-03,2019,3,March
+2019-03-04,netflix,11.76,debit,Television,Platinum Card,2019-03,2019,3,March
+2019-03-05,fancy restaurant,7.0,debit,Restaurants,Silver Card,2019-03,2019,3,March
+2019-03-06,credit card payment,491.86,debit,Credit Card Payment,Checking,2019-03,2019,3,March
+2019-03-08,bp,34.08,debit,Gas & Fuel,Platinum Card,2019-03,2019,3,March
+2019-03-08,amazon,27.17,debit,Shopping,Platinum Card,2019-03,2019,3,March
+2019-03-08,gas company,49.0,debit,Utilities,Checking,2019-03,2019,3,March
+2019-03-09,spotify,10.69,debit,Music,Platinum Card,2019-03,2019,3,March
+2019-03-12,phone company,65.0,debit,Mobile Phone,Checking,2019-03,2019,3,March
+2019-03-12,bakery place,3.02,debit,Restaurants,Platinum Card,2019-03,2019,3,March
+2019-03-13,credit card payment,532.86,credit,Credit Card Payment,Platinum Card,2019-03,2019,3,March
+2019-03-13,credit card payment,301.79,credit,Credit Card Payment,Silver Card,2019-03,2019,3,March
+2019-03-14,credit card payment,305.27,debit,Credit Card Payment,Checking,2019-03,2019,3,March
+2019-03-14,credit card payment,301.79,debit,Credit Card Payment,Checking,2019-03,2019,3,March
+2019-03-14,brunch restaurant,8.0,debit,Restaurants,Platinum Card,2019-03,2019,3,March
+2019-03-15,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-03,2019,3,March
+2019-03-15,power company,60.0,debit,Utilities,Checking,2019-03,2019,3,March
+2019-03-18,best buy,320.99,debit,Electronics & Software,Platinum Card,2019-03,2019,3,March
+2019-03-18,grocery store,16.23,debit,Groceries,Platinum Card,2019-03,2019,3,March
+2019-03-19,amazon,13.84,debit,Shopping,Platinum Card,2019-03,2019,3,March
+2019-03-19,city water charges,35.0,debit,Utilities,Checking,2019-03,2019,3,March
+2019-03-20,state farm,75.0,debit,Auto Insurance,Checking,2019-03,2019,3,March
+2019-03-22,bp,37.51,debit,Gas & Fuel,Platinum Card,2019-03,2019,3,March
+2019-03-23,starbucks,5.2,debit,Coffee Shops,Platinum Card,2019-03,2019,3,March
+2019-03-25,internet service provider,75.0,debit,Internet,Checking,2019-03,2019,3,March
+2019-03-26,amazon,16.04,debit,Shopping,Platinum Card,2019-03,2019,3,March
+2019-03-27,brewing company,49.63,debit,Alcohol & Bars,Platinum Card,2019-03,2019,3,March
+2019-03-27,grocery store,4.46,debit,Groceries,Platinum Card,2019-03,2019,3,March
+2019-03-29,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-03,2019,3,March
+2019-03-30,starbucks,12.84,debit,Coffee Shops,Platinum Card,2019-03,2019,3,March
+2019-03-31,credit card payment,957.6,credit,Credit Card Payment,Platinum Card,2019-03,2019,3,March
+2019-04-01,credit card payment,1552.65,debit,Credit Card Payment,Checking,2019-04,2019,4,April
+2019-04-01,credit card payment,600.51,credit,Credit Card Payment,Platinum Card,2019-04,2019,4,April
+2019-04-01,amazon,13.09,debit,Shopping,Platinum Card,2019-04,2019,4,April
+2019-04-02,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-04,2019,4,April
+2019-04-04,grocery store,5.64,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-04,amazon,35.9,debit,Shopping,Platinum Card,2019-04,2019,4,April
+2019-04-04,netflix,11.76,debit,Television,Platinum Card,2019-04,2019,4,April
+2019-04-06,amazon,27.54,debit,Shopping,Platinum Card,2019-04,2019,4,April
+2019-04-08,gas company,30.0,debit,Utilities,Checking,2019-04,2019,4,April
+2019-04-09,credit card payment,436.75,debit,Credit Card Payment,Checking,2019-04,2019,4,April
+2019-04-09,grocery store,10.7,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-09,barbershop,30.0,debit,Haircut,Platinum Card,2019-04,2019,4,April
+2019-04-09,spotify,10.69,debit,Music,Platinum Card,2019-04,2019,4,April
+2019-04-10,phone company,65.0,debit,Mobile Phone,Checking,2019-04,2019,4,April
+2019-04-12,best buy,44.93,debit,Electronics & Software,Silver Card,2019-04,2019,4,April
+2019-04-12,grocery store,41.34,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-12,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-04,2019,4,April
+2019-04-13,quiktrip,38.94,debit,Gas & Fuel,Platinum Card,2019-04,2019,4,April
+2019-04-13,grocery store,16.87,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-13,vietnamese restaurant,20.64,debit,Restaurants,Platinum Card,2019-04,2019,4,April
+2019-04-15,power company,60.0,debit,Utilities,Checking,2019-04,2019,4,April
+2019-04-16,city water charges,35.0,debit,Utilities,Checking,2019-04,2019,4,April
+2019-04-18,state farm,75.0,debit,Auto Insurance,Checking,2019-04,2019,4,April
+2019-04-18,credit card payment,604.32,credit,Credit Card Payment,Silver Card,2019-04,2019,4,April
+2019-04-18,credit card payment,458.1,credit,Credit Card Payment,Platinum Card,2019-04,2019,4,April
+2019-04-19,credit card payment,604.32,debit,Credit Card Payment,Checking,2019-04,2019,4,April
+2019-04-19,grocery store,10.89,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-22,brewing company,14.4,debit,Alcohol & Bars,Silver Card,2019-04,2019,4,April
+2019-04-22,greek restaurant,64.52,debit,Restaurants,Silver Card,2019-04,2019,4,April
+2019-04-23,hardware store,29.56,debit,Home Improvement,Silver Card,2019-04,2019,4,April
+2019-04-25,internet service provider,75.0,debit,Internet,Checking,2019-04,2019,4,April
+2019-04-26,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-04,2019,4,April
+2019-04-27,brewing company,40.0,debit,Alcohol & Bars,Platinum Card,2019-04,2019,4,April
+2019-04-27,credit card payment,268.96,credit,Credit Card Payment,Silver Card,2019-04,2019,4,April
+2019-04-27,american tavern,14.74,debit,Restaurants,Silver Card,2019-04,2019,4,April
+2019-04-29,credit card payment,268.96,debit,Credit Card Payment,Checking,2019-04,2019,4,April
+2019-04-29,grocery store,5.64,debit,Groceries,Platinum Card,2019-04,2019,4,April
+2019-04-30,bp,39.08,debit,Gas & Fuel,Platinum Card,2019-04,2019,4,April
+2019-05-01,amazon,13.09,debit,Shopping,Platinum Card,2019-05,2019,5,May
+2019-05-02,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-05,2019,5,May
+2019-05-03,credit card payment,758.07,debit,Credit Card Payment,Checking,2019-05,2019,5,May
+2019-05-04,netflix,13.9,debit,Television,Platinum Card,2019-05,2019,5,May
+2019-05-06,amazon,16.94,debit,Shopping,Platinum Card,2019-05,2019,5,May
+2019-05-07,amazon,38.56,debit,Shopping,Platinum Card,2019-05,2019,5,May
+2019-05-09,best buy,331.69,debit,Electronics & Software,Platinum Card,2019-05,2019,5,May
+2019-05-09,spotify,10.69,debit,Music,Platinum Card,2019-05,2019,5,May
+2019-05-09,target,3.2,debit,Shopping,Platinum Card,2019-05,2019,5,May
+2019-05-09,gas company,30.0,debit,Utilities,Checking,2019-05,2019,5,May
+2019-05-10,best buy,21.39,debit,Electronics & Software,Silver Card,2019-05,2019,5,May
+2019-05-10,phone company,65.0,debit,Mobile Phone,Checking,2019-05,2019,5,May
+2019-05-10,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-05,2019,5,May
+2019-05-13,credit card payment,480.88,debit,Credit Card Payment,Checking,2019-05,2019,5,May
+2019-05-13,quiktrip,35.24,debit,Gas & Fuel,Silver Card,2019-05,2019,5,May
+2019-05-13,fancy restaurant,98.19,debit,Restaurants,Silver Card,2019-05,2019,5,May
+2019-05-13,greek restaurant,23.11,debit,Restaurants,Silver Card,2019-05,2019,5,May
+2019-05-14,grocery store,2.02,debit,Groceries,Silver Card,2019-05,2019,5,May
+2019-05-15,power company,60.0,debit,Utilities,Checking,2019-05,2019,5,May
+2019-05-17,credit card payment,575.33,credit,Credit Card Payment,Platinum Card,2019-05,2019,5,May
+2019-05-17,city water charges,35.0,debit,Utilities,Checking,2019-05,2019,5,May
+2019-05-20,state farm,75.0,debit,Auto Insurance,Checking,2019-05,2019,5,May
+2019-05-20,credit card payment,415.47,debit,Credit Card Payment,Checking,2019-05,2019,5,May
+2019-05-20,american tavern,32.53,debit,Restaurants,Silver Card,2019-05,2019,5,May
+2019-05-24,credit card payment,765.68,credit,Credit Card Payment,Silver Card,2019-05,2019,5,May
+2019-05-24,hardware store,27.96,debit,Home Improvement,Platinum Card,2019-05,2019,5,May
+2019-05-24,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-05,2019,5,May
+2019-05-24,brunch restaurant,8.0,debit,Restaurants,Platinum Card,2019-05,2019,5,May
+2019-05-25,quiktrip,36.76,debit,Gas & Fuel,Platinum Card,2019-05,2019,5,May
+2019-05-25,hardware store,30.99,debit,Home Improvement,Platinum Card,2019-05,2019,5,May
+2019-05-27,mexican restaurant,34.33,debit,Restaurants,Platinum Card,2019-05,2019,5,May
+2019-05-28,credit card payment,765.68,debit,Credit Card Payment,Checking,2019-05,2019,5,May
+2019-05-30,internet service provider,75.0,debit,Internet,Checking,2019-05,2019,5,May
+2019-05-30,american tavern,34.82,debit,Restaurants,Platinum Card,2019-05,2019,5,May
+2019-06-01,amazon,13.09,debit,Shopping,Platinum Card,2019-06,2019,6,June
+2019-06-03,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-06,2019,6,June
+2019-06-03,credit card payment,260.95,credit,Credit Card Payment,Platinum Card,2019-06,2019,6,June
+2019-06-03,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-06,2019,6,June
+2019-06-04,barbershop,30.0,debit,Haircut,Platinum Card,2019-06,2019,6,June
+2019-06-04,netflix,13.9,debit,Television,Platinum Card,2019-06,2019,6,June
+2019-06-05,grocery store,23.0,debit,Groceries,Platinum Card,2019-06,2019,6,June
+2019-06-05,mexican restaurant,23.24,debit,Restaurants,Platinum Card,2019-06,2019,6,June
+2019-06-06,starbucks,3.75,debit,Coffee Shops,Platinum Card,2019-06,2019,6,June
+2019-06-06,grocery store,5.64,debit,Groceries,Platinum Card,2019-06,2019,6,June
+2019-06-07,credit card payment,458.56,debit,Credit Card Payment,Checking,2019-06,2019,6,June
+2019-06-07,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-06,2019,6,June
+2019-06-07,gas company,30.0,debit,Utilities,Checking,2019-06,2019,6,June
+2019-06-09,spotify,10.69,debit,Music,Platinum Card,2019-06,2019,6,June
+2019-06-12,phone company,65.0,debit,Mobile Phone,Checking,2019-06,2019,6,June
+2019-06-13,credit card payment,152.72,credit,Credit Card Payment,Platinum Card,2019-06,2019,6,June
+2019-06-13,credit card payment,152.72,debit,Credit Card Payment,Checking,2019-06,2019,6,June
+2019-06-14,grocery store,10.69,debit,Groceries,Silver Card,2019-06,2019,6,June
+2019-06-15,bp,33.16,debit,Gas & Fuel,Silver Card,2019-06,2019,6,June
+2019-06-17,city water charges,35.0,debit,Utilities,Checking,2019-06,2019,6,June
+2019-06-17,power company,60.0,debit,Utilities,Checking,2019-06,2019,6,June
+2019-06-18,brewing company,15.0,debit,Alcohol & Bars,Silver Card,2019-06,2019,6,June
+2019-06-18,shell,41.83,debit,Gas & Fuel,Silver Card,2019-06,2019,6,June
+2019-06-19,state farm,75.0,debit,Auto Insurance,Checking,2019-06,2019,6,June
+2019-06-20,credit card payment,375.26,debit,Credit Card Payment,Checking,2019-06,2019,6,June
+2019-06-20,mike's construction co.,9200.0,debit,Home Improvement,Checking,2019-06,2019,6,June
+2019-06-20,credit card payment,100.68,credit,Credit Card Payment,Silver Card,2019-06,2019,6,June
+2019-06-21,credit card payment,100.68,debit,Credit Card Payment,Checking,2019-06,2019,6,June
+2019-06-21,biweekly paycheck,2000.0,credit,Paycheck,Checking,2019-06,2019,6,June
+2019-06-24,brewing company,15.0,debit,Alcohol & Bars,Silver Card,2019-06,2019,6,June
+2019-06-28,bp,30.64,debit,Gas & Fuel,Silver Card,2019-06,2019,6,June
+2019-06-30,internet service provider,75.0,debit,Internet,Checking,2019-06,2019,6,June
+2019-07-01,starbucks,7.0,debit,Coffee Shops,Silver Card,2019-07,2019,7,July
+2019-07-01,grocery store,99.47,debit,Groceries,Silver Card,2019-07,2019,7,July
+2019-07-01,hawaiian grill,24.97,debit,Restaurants,Silver Card,2019-07,2019,7,July
+2019-07-01,thai restaurant,24.0,debit,Restaurants,Silver Card,2019-07,2019,7,July
+2019-07-01,amazon,13.09,debit,Shopping,Platinum Card,2019-07,2019,7,July
+2019-07-02,hardware store,229.9,debit,Home Improvement,Platinum Card,2019-07,2019,7,July
+2019-07-02,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-07,2019,7,July
+2019-07-04,netflix,13.9,debit,Television,Platinum Card,2019-07,2019,7,July
+2019-07-05,brewing company,19.0,debit,Alcohol & Bars,Silver Card,2019-07,2019,7,July
+2019-07-05,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-07,2019,7,July
+2019-07-06,credit card payment,220.08,credit,Credit Card Payment,Silver Card,2019-07,2019,7,July
+2019-07-06,grocery store,92.98,debit,Groceries,Platinum Card,2019-07,2019,7,July
+2019-07-06,greek restaurant,23.26,debit,Restaurants,Platinum Card,2019-07,2019,7,July
+2019-07-07,hardware store,103.14,debit,Home Improvement,Platinum Card,2019-07,2019,7,July
+2019-07-08,credit card payment,305.28,debit,Credit Card Payment,Checking,2019-07,2019,7,July
+2019-07-08,credit card payment,220.08,debit,Credit Card Payment,Checking,2019-07,2019,7,July
+2019-07-09,credit card payment,549.72,credit,Credit Card Payment,Platinum Card,2019-07,2019,7,July
+2019-07-09,spotify,10.69,debit,Music,Platinum Card,2019-07,2019,7,July
+2019-07-10,phone company,65.0,debit,Mobile Phone,Checking,2019-07,2019,7,July
+2019-07-10,gas company,30.0,debit,Utilities,Checking,2019-07,2019,7,July
+2019-07-15,grocery store,87.14,debit,Groceries,Silver Card,2019-07,2019,7,July
+2019-07-16,amazon,89.99,debit,Shopping,Platinum Card,2019-07,2019,7,July
+2019-07-16,power company,60.0,debit,Utilities,Checking,2019-07,2019,7,July
+2019-07-17,city water charges,35.0,debit,Utilities,Checking,2019-07,2019,7,July
+2019-07-18,state farm,75.0,debit,Auto Insurance,Checking,2019-07,2019,7,July
+2019-07-18,credit card payment,814.5,debit,Credit Card Payment,Checking,2019-07,2019,7,July
+2019-07-18,bp,36.42,debit,Gas & Fuel,Silver Card,2019-07,2019,7,July
+2019-07-18,grocery store,29.83,debit,Groceries,Platinum Card,2019-07,2019,7,July
+2019-07-18,brunch restaurant,8.82,debit,Restaurants,Platinum Card,2019-07,2019,7,July
+2019-07-19,credit card payment,115.52,credit,Credit Card Payment,Platinum Card,2019-07,2019,7,July
+2019-07-19,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-07,2019,7,July
+2019-07-19,mexican restaurant,28.0,debit,Restaurants,Platinum Card,2019-07,2019,7,July
+2019-07-22,credit card payment,257.08,credit,Credit Card Payment,Silver Card,2019-07,2019,7,July
+2019-07-22,thai restaurant,26.67,debit,Restaurants,Silver Card,2019-07,2019,7,July
+2019-07-23,credit card payment,257.08,debit,Credit Card Payment,Checking,2019-07,2019,7,July
+2019-07-24,starbucks,2.5,debit,Coffee Shops,Silver Card,2019-07,2019,7,July
+2019-07-27,barbershop,30.0,debit,Haircut,Silver Card,2019-07,2019,7,July
+2019-07-28,hardware store,44.31,debit,Home Improvement,Platinum Card,2019-07,2019,7,July
+2019-07-29,grocery store,5.35,debit,Groceries,Platinum Card,2019-07,2019,7,July
+2019-07-29,fancy restaurant,44.92,debit,Restaurants,Silver Card,2019-07,2019,7,July
+2019-07-30,grocery store,15.77,debit,Groceries,Platinum Card,2019-07,2019,7,July
+2019-07-30,internet service provider,75.0,debit,Internet,Checking,2019-07,2019,7,July
+2019-08-01,amazon,13.09,debit,Shopping,Platinum Card,2019-08,2019,8,August
+2019-08-02,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-08,2019,8,August
+2019-08-02,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-08,2019,8,August
+2019-08-03,bp,36.36,debit,Gas & Fuel,Platinum Card,2019-08,2019,8,August
+2019-08-03,grocery store,3.96,debit,Groceries,Platinum Card,2019-08,2019,8,August
+2019-08-03,american tavern,23.47,debit,Restaurants,Platinum Card,2019-08,2019,8,August
+2019-08-04,netflix,13.9,debit,Television,Platinum Card,2019-08,2019,8,August
+2019-08-05,brewing company,18.0,debit,Alcohol & Bars,Silver Card,2019-08,2019,8,August
+2019-08-05,credit card payment,349.28,credit,Credit Card Payment,Platinum Card,2019-08,2019,8,August
+2019-08-05,credit card payment,117.65,credit,Credit Card Payment,Silver Card,2019-08,2019,8,August
+2019-08-06,credit card payment,521.17,debit,Credit Card Payment,Checking,2019-08,2019,8,August
+2019-08-06,credit card payment,117.65,debit,Credit Card Payment,Checking,2019-08,2019,8,August
+2019-08-06,hardware store,125.0,debit,Home Improvement,Checking,2019-08,2019,8,August
+2019-08-08,grocery store,11.72,debit,Groceries,Silver Card,2019-08,2019,8,August
+2019-08-09,spotify,10.69,debit,Music,Platinum Card,2019-08,2019,8,August
+2019-08-09,gas company,30.0,debit,Utilities,Checking,2019-08,2019,8,August
+2019-08-12,phone company,65.0,debit,Mobile Phone,Checking,2019-08,2019,8,August
+2019-08-12,thai restaurant,26.67,debit,Restaurants,Silver Card,2019-08,2019,8,August
+2019-08-14,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-08,2019,8,August
+2019-08-15,credit card payment,335.2,debit,Credit Card Payment,Checking,2019-08,2019,8,August
+2019-08-15,power company,60.0,debit,Utilities,Checking,2019-08,2019,8,August
+2019-08-16,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-08,2019,8,August
+2019-08-16,city water charges,35.0,debit,Utilities,Checking,2019-08,2019,8,August
+2019-08-17,credit card payment,87.17,credit,Credit Card Payment,Platinum Card,2019-08,2019,8,August
+2019-08-17,grocery store,33.15,debit,Groceries,Platinum Card,2019-08,2019,8,August
+2019-08-17,barbershop,19.0,debit,Haircut,Platinum Card,2019-08,2019,8,August
+2019-08-17,american tavern,3.5,debit,Restaurants,Platinum Card,2019-08,2019,8,August
+2019-08-19,credit card payment,1248.95,debit,Credit Card Payment,Checking,2019-08,2019,8,August
+2019-08-20,state farm,75.0,debit,Auto Insurance,Checking,2019-08,2019,8,August
+2019-08-20,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-08,2019,8,August
+2019-08-21,shell,34.69,debit,Gas & Fuel,Platinum Card,2019-08,2019,8,August
+2019-08-23,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-08,2019,8,August
+2019-08-25,brunch restaurant,39.43,debit,Restaurants,Platinum Card,2019-08,2019,8,August
+2019-08-26,hardware store,66.75,debit,Home Improvement,Silver Card,2019-08,2019,8,August
+2019-08-29,starbucks,3.0,debit,Coffee Shops,Platinum Card,2019-08,2019,8,August
+2019-08-30,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-08,2019,8,August
+2019-08-30,internet service provider,75.0,debit,Internet,Checking,2019-08,2019,8,August
+2019-08-30,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-08,2019,8,August
+2019-08-31,hardware store,68.04,debit,Home Improvement,Platinum Card,2019-08,2019,8,August
+2019-08-31,bbq restaurant,41.78,debit,Restaurants,Silver Card,2019-08,2019,8,August
+2019-09-01,amazon,13.09,debit,Shopping,Platinum Card,2019-09,2019,9,September
+2019-09-03,mortgage payment,1100.0,debit,Mortgage & Rent,Checking,2019-09,2019,9,September
+2019-09-03,fancy restaurant,41.24,debit,Restaurants,Silver Card,2019-09,2019,9,September
+2019-09-04,netflix,13.9,debit,Television,Platinum Card,2019-09,2019,9,September
+2019-09-05,starbucks,3.75,debit,Coffee Shops,Platinum Card,2019-09,2019,9,September
+2019-09-06,credit card payment,1390.37,credit,Credit Card Payment,Platinum Card,2019-09,2019,9,September
+2019-09-06,credit card payment,1390.37,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-06,credit card payment,502.75,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-07,brewing company,12.87,debit,Alcohol & Bars,Platinum Card,2019-09,2019,9,September
+2019-09-08,brewing company,19.3,debit,Alcohol & Bars,Platinum Card,2019-09,2019,9,September
+2019-09-09,shell,28.77,debit,Gas & Fuel,Platinum Card,2019-09,2019,9,September
+2019-09-09,grocery store,65.09,debit,Groceries,Silver Card,2019-09,2019,9,September
+2019-09-09,hardware store,26.25,debit,Home Improvement,Silver Card,2019-09,2019,9,September
+2019-09-09,spotify,10.69,debit,Music,Platinum Card,2019-09,2019,9,September
+2019-09-09,gas company,30.0,debit,Utilities,Checking,2019-09,2019,9,September
+2019-09-11,credit card payment,360.56,credit,Credit Card Payment,Silver Card,2019-09,2019,9,September
+2019-09-11,phone company,65.0,debit,Mobile Phone,Checking,2019-09,2019,9,September
+2019-09-12,credit card payment,360.56,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-13,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-09,2019,9,September
+2019-09-13,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-09,2019,9,September
+2019-09-14,grocery store,46.44,debit,Groceries,Platinum Card,2019-09,2019,9,September
+2019-09-15,amazon,47.66,debit,Shopping,Platinum Card,2019-09,2019,9,September
+2019-09-16,credit card payment,90.57,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-16,credit card payment,90.57,credit,Credit Card Payment,Silver Card,2019-09,2019,9,September
+2019-09-16,city water charges,35.0,debit,Utilities,Checking,2019-09,2019,9,September
+2019-09-17,credit card payment,186.13,credit,Credit Card Payment,Platinum Card,2019-09,2019,9,September
+2019-09-17,power company,60.0,debit,Utilities,Checking,2019-09,2019,9,September
+2019-09-18,state farm,75.0,debit,Auto Insurance,Checking,2019-09,2019,9,September
+2019-09-18,credit card payment,1606.46,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-19,brewing company,40.81,debit,Alcohol & Bars,Platinum Card,2019-09,2019,9,September
+2019-09-19,starbucks,2.75,debit,Coffee Shops,Platinum Card,2019-09,2019,9,September
+2019-09-20,credit card payment,9.43,credit,Credit Card Payment,Silver Card,2019-09,2019,9,September
+2019-09-22,seafood restaurant,131.1,debit,Restaurants,Platinum Card,2019-09,2019,9,September
+2019-09-23,credit card payment,9.43,debit,Credit Card Payment,Checking,2019-09,2019,9,September
+2019-09-23,grocery store,27.71,debit,Groceries,Platinum Card,2019-09,2019,9,September
+2019-09-23,amazon,24.63,debit,Shopping,Platinum Card,2019-09,2019,9,September
+2019-09-27,biweekly paycheck,2250.0,credit,Paycheck,Checking,2019-09,2019,9,September
+2019-09-28,bp,33.46,debit,Gas & Fuel,Platinum Card,2019-09,2019,9,September
+2019-09-28,sheetz,4.27,debit,Gas & Fuel,Platinum Card,2019-09,2019,9,September
+2019-09-30,starbucks,1.75,debit,Coffee Shops,Platinum Card,2019-09,2019,9,September
+2019-09-30,internet service provider,75.0,debit,Internet,Checking,2019-09,2019,9,September
+2026-06-24 00:04:23.760817,starbucks,300.0,credit,coffee shops,platinum card,2026-06,2026,6,June
+2026-06-24,netflix,500.0,debit,Entertainment,Platinum Card,2026-06,2026,6,June
+2026-06-24,netflix,200.0,debit,Home Improvement,Checking,2026-06,2026,6,June
+2026-06-24,netflix,200.0,debit,Television,Platinum Card,2026-06,2026,6,June
+2026-06-24,netflix,200.0,debit,Gas & Fuel,Silver Card,2026-06,2026,6,June
+2026-06-24,shopping,1200.0,debit,Gas & Fuel,Platinum Card,2026-06,2026,6,June
+2026-06-24,amazon,1200.0,debit,Shopping,Platinum Card,2026-06,2026,6,June
+2026-06-26,amazon,250.0,debit,Shopping,Checking,2026-06,2026,6,June
